@@ -1,3 +1,4 @@
 # first-repo
-first git repository 
-author- ankit ganguly
+first git repository
+<br>
+Author- Ankit Ganguly
