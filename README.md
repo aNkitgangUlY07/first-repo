@@ -1,4 +1,4 @@
 # first-repo
-first git repository
+This is my first Git Repository.
 <br>
-Author- Ankit Ganguly
+Author- Ankit Ganguly.
